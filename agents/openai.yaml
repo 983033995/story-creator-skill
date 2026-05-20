@@ -1,0 +1,9 @@
+interface:
+  display_name: "Story Creator"
+  short_description: "用 DeepSeek 创作文本、用 ChatGPT 生成漫画图，或运行全链路"
+  default_prompt: "Use $story-creator to run DeepSeek-only writing, ChatGPT-only image generation, or the full DeepSeek-to-ChatGPT novel/comic production chain."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "chrome"
+      description: "Chrome plugin for claiming the user's logged-in DeepSeek and ChatGPT tabs"
